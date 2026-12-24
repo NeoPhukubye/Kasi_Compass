@@ -17,27 +17,27 @@
             <h1>Kasi Compass</h1>
             <p class="tagline">Every stop tells a story.</p>
             <div class="header-actions">
-                <div class="accessibility-menu" role="menu" aria-label="Accessibility settings">
-                    <button id="btn-accessibility" class="accessibility-trigger" aria-expanded="false" aria-haspopup="true" aria-label="Accessibility settings">
+                <div class="accessibility-menu">
+                    <button id="btn-accessibility" class="accessibility-trigger" aria-expanded="false" aria-controls="accessibility-panel" aria-label="Accessibility settings">
                         <span aria-hidden="true">⚙</span>
                         <span class="sr-only">Accessibility</span>
                     </button>
-                    <div id="accessibility-panel" class="accessibility-panel hidden" role="menu">
+                    <div id="accessibility-panel" class="accessibility-panel hidden" role="group" aria-label="Accessibility settings">
                         <div class="accessibility-option">
                             <label for="toggle-large-print">
-                                <input type="checkbox" id="toggle-large-print" role="menuitemcheckbox" aria-checked="false">
+                                <input type="checkbox" id="toggle-large-print">
                                 <span>Large text (elderly-friendly)</span>
                             </label>
                         </div>
                         <div class="accessibility-option">
                             <label for="toggle-dyslexia-font">
-                                <input type="checkbox" id="toggle-dyslexia-font" role="menuitemcheckbox" aria-checked="false">
+                                <input type="checkbox" id="toggle-dyslexia-font">
                                 <span>Dyslexia-friendly font</span>
                             </label>
                         </div>
                         <div class="accessibility-option">
                             <label for="toggle-high-contrast">
-                                <input type="checkbox" id="toggle-high-contrast" role="menuitemcheckbox" aria-checked="false">
+                                <input type="checkbox" id="toggle-high-contrast">
                                 <span>High contrast</span>
                             </label>
                         </div>
